@@ -2,6 +2,8 @@
 
 A simple lane-based car game built with Pygame. Dodge incoming vehicles, score points, and watch difficulty increase as you progress.
 
+##Game Recoding - https://www.linkedin.com/posts/pratul21_gamedevelopment-python-pygame-ugcPost-7429423123885625344-w2kI?utm_source=share&utm_medium=member_desktop&rcm=ACoAADlNG10BQj0pxLpcWe83XwyIUX5FNjSwHYI
+
 ## Overview
 - Three-lane road with moving lane markers
 - Player car moves left/right between lanes
